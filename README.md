@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CivicLens AI
+
+**AI-Powered Civic Issue Reporting Platform for Karachi, Pakistan**
+
+CivicLens AI is a web-based platform that helps citizens report local civic issues and makes community concerns easier to understand through AI-powered analysis.
+
+## Problem Statement
+
+Citizens face everyday civic issues such as damaged roads, overflowing garbage, broken streetlights, water leakage, and drainage problems. These concerns can be difficult to organize and understand collectively.
+
+## Our Solution
+
+CivicLens AI provides a simple platform where citizens can submit civic issue reports with descriptions, locations, and photographs. AI helps classify reports, identify priority levels, generate summaries, and detect potential duplicate reports.
+
+## Key Features
+
+- **Civic Issue Reporting:** Submit reports with category, description, location, and image.
+- **Location Autocomplete:** Select locations across Karachi.
+- **AI Classification:** Automatically categorize civic issues using Gemini AI.
+- **AI Priority Detection:** Identify high, medium, and low priority reports.
+- **AI Summaries:** Generate concise summaries of reported issues.
+- **Duplicate Detection:** Identify potentially duplicate reports.
+- **Public Dashboard:** View reports, their statuses, and overall statistics.
+- **Analytics:** Explore category-wise and status-wise report insights.
+
+## Technology Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Supabase
+- Google Gemini API
+- Recharts
+- Lucide React
+- Vercel
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js
+- npm
+- Supabase account
+- Google Gemini API key
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+Navigate to the project folder:
+
+```bash
+cd civiclens-ai
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env.local` file in the project root and add:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_publishable_key
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `/` — Homepage
+- `/report` — Submit a civic issue
+- `/dashboard` — View reports and analytics
 
-## Learn More
+## Project Vision
 
-To learn more about Next.js, take a look at the following resources:
+Our vision is to make civic concerns more visible, organized, and understandable through technology and AI.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**CivicLens AI — Turning citizen reports into smarter cities.**
