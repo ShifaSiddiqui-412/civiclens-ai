@@ -38,7 +38,9 @@ export default function DashboardPage() {
 
     const { data, error } = await supabase
       .from("reports")
-      .select("*")
+      .select(
+        "id, category, description, location, status, created_at, ai_category, ai_priority, ai_summary, is_duplicate"
+      )
       .order("created_at", { ascending: false });
 
     if (error) {

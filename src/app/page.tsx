@@ -35,6 +35,7 @@ export default function Home() {
             <Link href="#about" className="hover:text-[#C66B45]">Our purpose</Link>
             <Link href="#issues" className="hover:text-[#C66B45]">Civic issues</Link>
             <Link href="#process" className="hover:text-[#C66B45]">How it works</Link>
+            <Link href="/dashboard" className="hover:text-[#C66B45]">Dashboard</Link>
           </div>
 
           <Link
