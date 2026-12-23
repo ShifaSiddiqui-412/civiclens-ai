@@ -98,7 +98,7 @@ export default function Home() {
           <div className="relative h-[480px] overflow-hidden bg-[#D9DFD2]">
 
             <Image
-              src="/Image/Kar2.jfif"
+              src="/Image/Kar4.jpg"
               alt="Urban street in Karachi"
               fill
               priority
