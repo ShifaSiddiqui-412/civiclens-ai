@@ -49,7 +49,7 @@ CivicLens AI provides a simple platform where citizens can submit civic issue re
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git https://github.com/ShifaSiddiqui-412/civiclens-ai.git
 ```
 
 Navigate to the project folder:
